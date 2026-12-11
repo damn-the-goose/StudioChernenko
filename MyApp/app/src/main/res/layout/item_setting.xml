@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="48dp" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingHorizontal="2dp" android:paddingVertical="12dp"
+    android:clickable="true" android:focusable="true">
+    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:text="Тема" android:textColor="@color/ink" android:textSize="15sp"/>
+    <TextView android:id="@+id/setting_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="@color/muted" android:textSize="14sp"/>
+    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginStart="8dp"
+        android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+</LinearLayout>

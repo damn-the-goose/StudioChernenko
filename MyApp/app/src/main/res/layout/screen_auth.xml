@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+        android:gravity="center_vertical" android:layout_marginBottom="16dp">
+        <ImageView android:id="@+id/auth_back" android:layout_width="44dp" android:layout_height="44dp"
+            android:padding="10dp" android:src="@drawable/ic_back" android:tint="@color/ink"
+            android:background="@drawable/bg_row_ripple" android:contentDescription="Назад"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp"
+            android:text="Студия Черненко" android:textColor="@color/muted" android:textStyle="bold" android:textSize="15sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/auth_title" style="@style/StudioTitle" android:text="Войти"/>
+    <LinearLayout android:id="@+id/auth_name_group" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"/>
+    <TextView style="@style/StudioFieldLabel" android:text="Email"/>
+    <EditText android:id="@+id/auth_email" style="@style/StudioField" android:contentDescription="Email" android:inputType="textEmailAddress" android:hint="Email"/>
+    <TextView style="@style/StudioFieldLabel" android:text="Пароль"/>
+    <EditText android:id="@+id/auth_password" style="@style/StudioField" android:contentDescription="Пароль" android:inputType="textPassword" android:hint="Пароль"/>
+    <TextView android:id="@+id/auth_submit" style="@style/StudioButton" android:layout_marginTop="4dp" android:layout_marginBottom="10dp" android:text="Войти" android:background="@drawable/bg_primary_ripple" android:textColor="@color/on_primary"/>
+    <TextView android:id="@+id/auth_toggle" style="@style/StudioButton" android:layout_marginBottom="10dp" android:text="Регистрация"/>
+    <TextView android:id="@+id/auth_demo" style="@style/StudioButton" android:layout_marginBottom="10dp" android:text="Демонстрационные аккаунты" />
+</LinearLayout>

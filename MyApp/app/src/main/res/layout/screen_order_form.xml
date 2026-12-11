@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/order_form_title" style="@style/StudioTitle" android:text="Создать заказ"/>
+    <TextView style="@style/StudioFieldLabel" android:text="Название проекта"/>
+    <EditText android:id="@+id/order_name" style="@style/StudioField" android:contentDescription="Название проекта" android:hint="Например, баннер для мероприятия" android:inputType="textCapSentences"/>
+    <TextView style="@style/StudioFieldLabel" android:text="Тип дизайна"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+        android:minHeight="52dp" android:background="@drawable/bg_field">
+        <Spinner android:id="@+id/order_category" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="52dp" android:background="@null" android:paddingStart="16dp" android:paddingEnd="44dp"
+            android:contentDescription="Тип дизайна"/>
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="16dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+    </FrameLayout>
+    <TextView style="@style/StudioFieldLabel" android:text="Описание задачи"/>
+    <EditText android:id="@+id/order_description" style="@style/StudioField" android:contentDescription="Описание задачи" android:hint="Опишите задачу подробнее" android:minLines="3" android:gravity="top" android:inputType="textCapSentences|textMultiLine"/>
+    <TextView style="@style/StudioFieldLabel" android:text="Желаемый результат"/>
+    <EditText android:id="@+id/order_outcome" style="@style/StudioField" android:contentDescription="Желаемый результат" android:inputType="textCapSentences"/>
+    <TextView android:id="@+id/order_due" style="@style/StudioButton" android:layout_marginBottom="14dp"
+        android:gravity="start|center_vertical" android:drawableStart="@drawable/ic_calendar" android:drawablePadding="10dp"
+        android:textColor="@color/ink" android:text="Дедлайн" />
+    <TextView style="@style/StudioFieldLabel" android:text="Приоритет"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+        android:minHeight="52dp" android:background="@drawable/bg_field">
+        <Spinner android:id="@+id/order_priority" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="52dp" android:background="@null" android:paddingStart="16dp" android:paddingEnd="44dp"
+            android:contentDescription="Приоритет"/>
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="16dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+    </FrameLayout>
+    <TextView android:id="@+id/order_price_label" style="@style/StudioFieldLabel" android:text="Стоимость, ₽"/>
+    <EditText android:id="@+id/order_price" style="@style/StudioField" android:contentDescription="Стоимость"
+        android:hint="Например, 550" android:inputType="number"/>
+    <TextView android:id="@+id/order_save" style="@style/StudioButton" android:layout_marginTop="4dp" android:layout_marginBottom="10dp" android:text="Создать заказ" android:background="@drawable/bg_primary_ripple" android:textColor="@color/on_primary"/>
+</LinearLayout>

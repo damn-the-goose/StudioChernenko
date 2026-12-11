@@ -1,0 +1,17 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/studio_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@drawable/bg_aurora">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <ScrollView android:id="@+id/studio_scroll" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
+            <LinearLayout android:id="@+id/studio_content" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="18dp"
+                android:paddingTop="14dp" android:paddingBottom="8dp"/>
+        </ScrollView>
+        <include layout="@layout/bottom_navigation"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/studio_fab" android:layout_width="54dp" android:layout_height="54dp"
+        android:layout_gravity="bottom|end" android:layout_marginEnd="22dp" android:layout_marginBottom="88dp"
+        android:padding="15dp" android:background="@drawable/bg_fab" android:src="@drawable/ic_plus" android:tint="@color/on_primary"
+        android:scaleType="fitCenter" android:elevation="10dp" android:visibility="gone"
+        android:clickable="true" android:focusable="true" android:contentDescription="Создать заказ"/>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/orders_title" style="@style/StudioTitle" android:text="Все задачи"/>
+    <EditText android:id="@+id/orders_search" style="@style/StudioField" android:contentDescription="Поиск по названию" android:hint="Поиск…" android:inputType="text"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="2dp" android:layout_marginBottom="8dp" android:scrollbars="none" android:fillViewport="false">
+        <LinearLayout android:id="@+id/orders_filters" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal"/>
+    </HorizontalScrollView>
+    <LinearLayout android:id="@+id/orders_results" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+</LinearLayout>

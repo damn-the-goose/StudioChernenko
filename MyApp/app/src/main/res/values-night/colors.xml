@@ -1,0 +1,28 @@
+<resources>
+    <color name="bg">#0B0D12</color>
+    <color name="ink">#F4F7F8</color>
+    <color name="muted">#AEB6C0</color>
+    <color name="paper">#1B1E26</color>
+    <color name="card">#F21B1E26</color>
+    <color name="glass">#E61B1E26</color>
+    <color name="accent">#1CAEA4</color>
+    <color name="accent_bright">#7DEBE2</color>
+    <color name="soft">#173B37</color>
+    <color name="primary">#1CAEA4</color>
+    <color name="on_primary">#050A0B</color>
+    <color name="sheet">#F51B1E26</color>
+    <color name="outline">#333845</color>
+    <color name="outline_strong">#33F4F7F8</color>
+    <color name="nav_surface">#FA12151C</color>
+    <color name="nav_active">#FF15423D</color>
+    <color name="ripple">#3A1CAEA4</color>
+    <color name="danger">#FF7A7A</color>
+    <color name="overdue">#FFA173</color>
+    <color name="done">#5CCB8F</color>
+    <color name="review">#86B4FF</color>
+    <color name="event_amber">#F2BF6D</color>
+    <color name="event_purple">#86B4FF</color>
+    <color name="event_teal">#6FF5EB</color>
+    <color name="logo_bg">#0A0C10</color>
+    <color name="logo_mark">#F4F7F8</color>
+</resources>

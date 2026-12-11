@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+    android:gravity="center_vertical" android:paddingHorizontal="10dp" android:paddingVertical="9dp"
+    android:layout_marginBottom="2dp" android:background="@drawable/bg_row_ripple"
+    android:focusable="true" android:clickable="true">
+    <ImageView android:id="@+id/task_thumbnail" android:layout_width="52dp" android:layout_height="52dp"
+        android:layout_marginEnd="13dp" android:background="@drawable/bg_thumbnail" android:clipToOutline="true"
+        android:scaleType="fitXY" android:importantForAccessibility="no"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/task_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" android:textSize="16sp" android:textColor="@color/ink" android:textStyle="bold"/>
+        <TextView android:id="@+id/task_metadata" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="@color/muted"/>
+    </LinearLayout>
+    <View android:id="@+id/task_indicator" android:layout_width="8dp" android:layout_height="8dp"
+        android:layout_marginStart="10dp" android:background="@drawable/bg_dot" android:importantForAccessibility="no"/>
+</LinearLayout>
